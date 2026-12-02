@@ -1,0 +1,148 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Menopause &amp; Perimenopause Tracker: symptoms, HRT and a doctor report</title>
+  <meta name="description" content="Log hot flashes, sleep, mood and more in 30 seconds a day, spot your triggers, track HRT and your changing cycle, and take a one-page report to your doctor. Your health entries stay on your iPhone.">
+  <meta name="color-scheme" content="light dark">
+  <meta name="theme-color" content="#FBF6F1" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#1B1019" media="(prefers-color-scheme: dark)">
+  <meta property="og:title" content="Menopause &amp; Perimenopause Tracker">
+  <meta property="og:description" content="Track symptoms in 30 seconds a day, find your triggers and walk into your next appointment prepared.">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="https://jerryjrdev.github.io/menopause-tracker-site/assets/img/app-icon-512.png">
+  <meta property="og:url" content="https://jerryjrdev.github.io/menopause-tracker-site/">
+  <!-- TODO(launch): once the App Store ID exists, add: <meta name="apple-itunes-app" content="app-id=YOUR_APP_ID"> -->
+  <link rel="icon" href="assets/img/favicon-64.png" type="image/png">
+  <link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png">
+  <link rel="stylesheet" href="assets/styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <div class="container">
+      <a class="brand" href="index.html"><img src="assets/img/favicon-64.png" alt="" width="34" height="34">Menopause &amp; Perimenopause Tracker</a>
+      <nav class="site-nav" aria-label="Main">
+        <ul>
+          <li><a href="#features">Features</a></li>
+          <li><a href="privacy.html">Privacy</a></li>
+          <li><a href="terms.html">Terms</a></li>
+          <li><a href="community-guidelines.html">Community</a></li>
+          <li><a href="support.html">Support</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="container">
+        <div>
+          <span class="eyebrow">For perimenopause &amp; menopause</span>
+          <h1 id="hero-title">You’re not <em>imagining</em> it.</h1>
+          <p class="lead">Hot flashes at 3am. Brain fog in meetings. Periods that arrive whenever they like. Log how you feel in 30 seconds a day, see what’s really driving it, and walk into your next appointment with a clear one-page report.</p>
+          <div class="cta-row">
+            <div>
+              <!-- TODO(launch): replace this placeholder with Apple's official badge and set href to the App Store URL. -->
+              <a class="appstore-badge" href="{{APP_STORE_URL}}" aria-label="Download on the App Store (placeholder link)">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+                <span><span class="small">Download on the</span><span class="big">App Store</span></span>
+              </a>
+              <span class="badge-note">Badge placeholder until launch</span>
+            </div>
+            <p class="fine">Free to download. Optional Premium subscription.</p>
+          </div>
+        </div>
+        <div class="phones" aria-hidden="true">
+          <div class="phone"><img src="assets/img/screen-today.jpg" alt="" width="414" height="900" loading="eager"></div>
+          <div class="phone"><img src="assets/img/screen-report.jpg" alt="" width="414" height="900" loading="lazy"></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="features" aria-labelledby="features-title">
+      <div class="container">
+        <div class="section-head">
+          <h2 id="features-title">Everything you need to understand this stage</h2>
+          <p>Small daily notes add up to real answers, for you and for your doctor.</p>
+        </div>
+        <ul class="features">
+          <li class="card">
+            <span class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="22 12 18 12 15 21 9 3 6 12 2 12"/></svg></span>
+            <h3>Track every symptom</h3>
+            <p>Hot flashes, night sweats, brain fog, sleep, mood, joint pain and more, with a 1–10 severity score and triggers.</p>
+          </li>
+          <li class="card">
+            <span class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="23 6 13.5 15.5 8.5 10.5 1 18"/><polyline points="17 6 23 6 23 12"/></svg></span>
+            <h3>See your patterns</h3>
+            <p>Trends over 7, 30 and 90 days, and which triggers make your symptoms worse.</p>
+          </li>
+          <li class="card">
+            <span class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2.5" y="8.5" width="19" height="7" rx="3.5" transform="rotate(-45 12 12)"/><line x1="9.5" y1="9.5" x2="14.5" y2="14.5"/></svg></span>
+            <h3>HRT &amp; supplement log</h3>
+            <p>Log estrogen, progesterone and supplements, with gentle dose reminders.</p>
+          </li>
+          <li class="card">
+            <span class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="18" rx="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg></span>
+            <h3>Changing-cycle tracking</h3>
+            <p>Periods, spotting, cycle length and gaps, made for irregular perimenopause cycles.</p>
+          </li>
+          <li class="card">
+            <span class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/></svg></span>
+            <h3>One-page doctor report</h3>
+            <p>Symptoms, cycle, medications and patterns on a single page. Print it, email it or AirDrop it.</p>
+          </li>
+          <li class="card">
+            <span class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"/><path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"/></svg></span>
+            <h3>Evidence-based relief</h3>
+            <p>CBT for hot flashes, sleep strategies, strength training and more. Every article cites its sources.</p>
+          </li>
+          <li class="card">
+            <span class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.8 4.6a5.5 5.5 0 0 0-7.8 0L12 5.7l-1-1.1a5.5 5.5 0 0 0-7.8 7.8l1 1.1L12 21.2l7.8-7.7 1-1.1a5.5 5.5 0 0 0 0-7.8z"/></svg></span>
+            <h3>Partner mode</h3>
+            <p>Short, kind cards that help the people you love understand what you’re going through, and how to help.</p>
+          </li>
+          <li class="card">
+            <span class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.9"/><path d="M16 3.1a4 4 0 0 1 0 7.8"/></svg></span>
+            <h3>Peer community <span class="tag">Coming soon</span></h3>
+            <p>Anonymous, moderated circles for hot flashes, sleep, HRT questions and more.</p>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="section section--tint" aria-labelledby="privacy-title">
+      <div class="container privacy-band">
+        <div>
+          <h2 id="privacy-title">Private by design</h2>
+          <p class="lead">Your symptoms are personal. We built the app so they stay with you.</p>
+        </div>
+        <div>
+          <ul class="checks">
+            <li><strong>Your health entries stay on your iPhone.</strong> Symptoms, medications and cycle data are stored on your device, not on our servers.</li>
+            <li><strong>No ads, never sold.</strong> We don’t use your data for advertising and we don’t sell it to anyone.</li>
+            <li><strong>No analytics or tracking tools.</strong> The app doesn’t send usage data or crash reports anywhere.</li>
+            <li><strong>You’re in control.</strong> Export your journal or delete it at any time from Settings.</li>
+          </ul>
+          <a class="btn" href="privacy.html">Read our Privacy Policy</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <ul class="footer-links">
+        <li><a href="privacy.html">Privacy Policy</a></li>
+        <li><a href="terms.html">Terms of Use</a></li>
+        <li><a href="community-guidelines.html">Community Guidelines</a></li>
+        <li><a href="support.html">Support</a></li>
+      </ul>
+      <p class="disclaimer">Menopause &amp; Perimenopause Tracker is for information and tracking only. It does not provide medical advice, diagnosis or treatment. Always talk to a qualified healthcare provider about your health. In an emergency, call your local emergency number.</p>
+      <p>© 2026 <span class="ph">{{LEGAL_NAME}}</span>. Apple, the Apple logo and App Store are trademarks of Apple Inc., registered in the U.S. and other countries.</p>
+    </div>
+  </footer>
+</body>
+</html>
